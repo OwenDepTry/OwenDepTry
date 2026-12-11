@@ -1,6 +1,6 @@
 <h1>Hi! <img src="https://cdn3.emoji.gg/emojis/2696-hellokitty-sparkle.png" width="32" height="32" alt="sparkle"/>, I'm Tín Đẹt! <img src="https://cdn3.emoji.gg/emojis/7745-moon.gif" width="32" height="32" alt="moon"/></h1>
 
-### A passionate Information Technology student majoring in Computer Science at Saigon University from Vietna
+### A passionate Information Technology student majoring in Computer Science at Saigon University from Vietnam
 
 ### 🌸 Featured Projects
 
