@@ -2,7 +2,7 @@
 
 ### A passionate Information Technology student majoring in Computer Science at Saigon University from Vietnam
 
-### 🌸 Featured Projects\
+### 🌸 Featured Projects
 
 - <img src="https://cdn3.emoji.gg/emojis/9691-hellokittyarrowr.gif" width="20" height="20" alt="arrow"/> [**Owen-Tarot-AI**](https://github.com/OwenDepTry/Owen-Tarot-AI): an AI tarot project written in Python.
 - <img src="https://cdn3.emoji.gg/emojis/9691-hellokittyarrowr.gif" width="20" height="20" alt="arrow"/> [**he-thong-quan-ly-cua-hang-thuc-pham**](https://github.com/OwenDepTry/he-thong-quan-ly-cua-hang-thuc-pham): a food store management system built with Java.
